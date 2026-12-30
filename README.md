@@ -4,11 +4,10 @@ Modular setup for a Raspberry Pi home server featuring network file storage, rem
 
 ## Prerequisites
 1. Flash Raspberry Pi OS Lite (64-bit) with SSH enabled.
-2. Assign a static IP to the Raspberry Pi on your router (e.g., `192.168.1.245`).
-3. Install Git and clone this repository:
+2. Install Git and clone this repository:
    ```bash
    sudo apt update && sudo apt install -y git
-   git clone [https://github.com/YOUR_USERNAME/pi-home-server.git](https://github.com/YOUR_USERNAME/pi-home-server.git) ~/pi-home-server
+   git clone [https://github.com/AdrianBD1/pi_home_server](https://github.com/AdrianBD1/pi_home_server) ~/pi-home-server
    cd ~/pi-home-server
    ```
 
