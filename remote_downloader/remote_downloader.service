@@ -1,0 +1,15 @@
+[Unit]
+Description=Remote Download Server (aria2c + yt-dlp)
+After=network-online.target
+RequiresMountsFor=/mnt/Disk2
+
+[Service]
+Type=simple
+User=piserver
+WorkingDirectory=/home/piserver/remote_downloader
+ExecStart=/usr/bin/python3 /home/piserver/remote_downloader/downloader.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

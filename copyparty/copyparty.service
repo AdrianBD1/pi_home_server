@@ -1,0 +1,15 @@
+[Unit]
+Description=Copyparty File Server
+After=network-online.target
+RequiresMountsFor=/mnt/Disk2
+
+[Service]
+Type=simple
+User=piserver
+WorkingDirectory=/home/piserver/copyparty
+ExecStart=/usr/bin/python3 /home/piserver/copyparty/copyparty-sfx.py -c /home/piserver/copyparty/cfg.txt
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

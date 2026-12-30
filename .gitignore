@@ -1,0 +1,10 @@
+# Private / local config files
+copyparty/cfg.txt
+yt_backup/playlists.conf
+**/cookies.txt
+
+# External binaries and runtime files
+copyparty-sfx.py
+*.log
+*.db
+*_archive.txt

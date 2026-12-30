@@ -1,0 +1,22 @@
+[accounts]
+  admin: CHANGE_PRIVATE_PASSWORD
+  guests: CHANGE_PUBLIC_PASSWORD
+
+[global]
+  re-maxage: 3600
+  e2dsa
+  e2ts
+  dedup
+  z
+  ftp: 39021
+
+[/Admin]
+  /mnt/Disk2/Admin
+  accs:
+    A: admin
+
+[/Public]
+  /mnt/Disk2/public
+  accs:
+    A: admin
+    rw: guests
