@@ -4,7 +4,7 @@ import subprocess
 
 DESTINATIONS = {
     "admin": "/mnt/Disk2/Admin/Pending_downloads",
-    "public": "/mnt/Disk2/public/Pending_downloads"
+    "public": "/mnt/Disk2/Public/Pending_downloads"
 }
 
 VIDEO_SITES = (

@@ -16,7 +16,7 @@ sudo chmod a+rx /usr/local/bin/yt-dlp
 
 echo "=== Creating destination folders ==="
 mkdir -p /mnt/Disk2/Adrian/Pending_downloads
-mkdir -p /mnt/Disk2/public/Pending_downloads
+mkdir -p /mnt/Disk2/Public/Pending_downloads
 
 echo "=== Copying downloader.py to $INSTALL_DIR ==="
 mkdir -p "$INSTALL_DIR"

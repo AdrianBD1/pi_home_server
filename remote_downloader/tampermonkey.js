@@ -12,7 +12,7 @@
     'use strict';
 
     const PI_URL = 'http://192.168.1.245:8888'; // Or 'http://piserver.local:8888'
-    const DEST = 'admin'; // Change to 'public' for other family members
+    const DEST = 'Admin'; // Change to 'Public' for other family members
 
     document.addEventListener('keydown', async function(e) {
         if (e.ctrlKey && e.altKey && e.key.toLowerCase() === 's') {

@@ -16,7 +16,7 @@
     A: admin
 
 [/Public]
-  /mnt/Disk2/public
+  /mnt/Disk2/Public
   accs:
     A: admin
     rw: guests
