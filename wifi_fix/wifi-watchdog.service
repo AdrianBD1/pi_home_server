@@ -1,0 +1,7 @@
+[Unit]
+Description=Reconnect WiFi if NetworkManager blocks autoconnect
+After=NetworkManager.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/wifi-watchdog.sh

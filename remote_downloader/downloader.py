@@ -27,7 +27,9 @@ class DownloadHandler(BaseHTTPRequestHandler):
             dest_key = 'public'
 
         # Fallback to 'public' if destination key is unknown
-        dest_dir = DESTINATIONS.get(dest_key, DESTINATIONS["public"])
+        if dest_key not in DESTINATIONS:
+            dest_key = "public"
+        dest_dir = DESTINATIONS[dest_key]
 
         if url:
             if any(site in url.lower() for site in VIDEO_SITES):

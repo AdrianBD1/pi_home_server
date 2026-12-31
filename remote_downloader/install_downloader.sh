@@ -3,7 +3,7 @@ set -e
 
 INSTALL_DIR="$HOME/remote_downloader"
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-CRON_JOB="@reboot sleep 20 && /usr/local/bin/yt-dlp -U > /dev/null 2>&1"
+CRON_JOB="@reboot sleep 30 && /usr/local/bin/yt-dlp -U > /var/log/yt-dlp-update.log 2>&1"
 
 echo "=== Installing downloader dependencies ==="
 sudo apt update
@@ -15,7 +15,7 @@ sudo wget -O /usr/local/bin/yt-dlp \
 sudo chmod a+rx /usr/local/bin/yt-dlp
 
 echo "=== Creating destination folders ==="
-mkdir -p /mnt/Disk2/Adrian/Pending_downloads
+mkdir -p /mnt/Disk2/Admin/Pending_downloads
 mkdir -p /mnt/Disk2/Public/Pending_downloads
 
 echo "=== Copying downloader.py to $INSTALL_DIR ==="

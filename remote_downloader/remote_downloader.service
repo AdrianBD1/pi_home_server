@@ -1,7 +1,8 @@
 [Unit]
 Description=Remote Download Server (aria2c + yt-dlp)
-After=network-online.target
-RequiresMountsFor=/mnt/Disk2
+After=network-online.target mnt-Disk2.mount
+Wants=network-online.target
+BindsTo=mnt-Disk2.mount
 
 [Service]
 Type=simple
@@ -12,4 +13,4 @@ Restart=on-failure
 RestartSec=5
 
 [Install]
-WantedBy=multi-user.target
+WantedBy=mnt-Disk2.mount
